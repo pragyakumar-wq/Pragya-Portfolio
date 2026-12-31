@@ -1,6 +1,6 @@
 # Pragya Kumar — Spotlight Portfolio
 
-Modular HTML, CSS, and JavaScript portfolio ready for VS Code and GitHub Pages.
+
 
 ## Folder Structure
 - `index.html` — Clean page layout & sections
